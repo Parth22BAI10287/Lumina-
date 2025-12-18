@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Lumina Studio Python",
+  "description": "Professional image analysis and creative visualization tool implemented in Python with Streamlit.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "entrypoint": "main.py"
+}
